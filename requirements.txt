@@ -1,0 +1,33 @@
+# File & Speech Lab — зависимости проекта
+
+# Web UI
+streamlit>=1.32,<2.0
+
+# PDF
+pdfplumber>=0.10.0
+pdf2image>=1.17.0
+
+# OCR (изображения + PDF)
+easyocr>=1.7.0
+# easyocr требует torch — будет установлен автоматически.
+# При проблемах на CPU установите вручную: pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# STT (распознавание речи, локально, без Google API)
+faster-whisper>=1.0.0
+
+# AI Summary / QA (OpenAI API)
+openai>=1.0.0
+
+# TTS (озвучка текста)
+edge-tts>=6.1.0
+
+# Экспорт в PDF
+reportlab>=4.0.0
+
+# Утилиты
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Ноутбук golden path (опционально — нужен только для notebooks/*.ipynb)
+# jupyter>=1.0.0
+# nbformat>=5.9.0
